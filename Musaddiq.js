@@ -10,7 +10,7 @@ alert('Musaddiq');
 
             // 3. (Optional) Set other attributes like alt text, width, height
             newImage.alt = 'A dynamically added placeholder image';
-            newImage.width = 150;
+            newImage.width = 1096;
             newImage.height = 150;
 
             // 4. Append the new image element to an existing element in the DOM
